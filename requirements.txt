@@ -1,0 +1,10 @@
+# IoT Home Network Security Scanner - Python Dependencies
+
+# Network scanning
+python-nmap>=0.7.1
+
+# SSH connectivity and authentication
+paramiko>=3.0.0
+
+# Note: telnetlib is part of Python standard library
+# Note: json is part of Python standard library
